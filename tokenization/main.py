@@ -1,6 +1,6 @@
 import tiktoken
 
-enc = tiktoken.encoding_for_model("gpt-4o")
+enc = tiktoken.encoding_for_model("openai/gpt-oss-120b")
 
 text = "Hey There! My name is Piyush Garg"
 tokens = enc.encode(text)
